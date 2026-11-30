@@ -1,0 +1,16 @@
+## 1. Objetivo
+Creacion de bitacora estandard para un SOC, con el fin de registrar, rastrear y documentar los eventos de seguridad, los cambios y las operaciones diarias del laboratorio.
+
+## 2. Plantillas Creadas en LibreOffice
+Diseño de un libro de calculo con 7 hojas, cada uno con los campos (ID, Fecha, Sistema Afectado, Criticidad, Estado, Responsable, SLA, Fecha de Cierre y Evidencia):
+
+1. **Vulnerabilidades:** Registro de hallazgos de Nessus y su remediacion (Fase 02)
+2. **Incidentes:** Registro del ataque de fuerza bruta detectado por Wazuh (Fase 03)
+3. **Salud de Controles:** Auditoria de Lynis y remediacion de ClamAV (Fase 06)
+4. **Cambios:** Despliegue de Velociraptor para DFIR (Fase 05)
+5. **IAM:** Altas y bajas de usuarios en Keycloak (Fase 08)
+6. **Continuidad:** Verificacion de respaldos del laboratorio
+7. **Terceros:** Evaluacion del proveedor Tenable 
+
+## 3. **Archivo de Evidencia**
+![Bitacoras](../../evidence/fase-09/capturas/bitacora.JPG)
