@@ -35,9 +35,9 @@ Demostrar el uso de la gestion de vulnerabilidades, monitoreo SIEM, proteccion d
 - **Fase 04:** DLP y proteccion de datos
 - **Fase 05:** Gestion de Endpoints y Salud de Controles
 - **Fase 06:** Línea Base de Seguridad
-- **Fase 07:**
-- **Fase 08:**
-- **Fase 09:**
+- **Fase 07:** Certificados SSL TLS 
+- **Fase 08:** IAM y Gestion de Accesos 
+- **Fase 09:** Bitacoras Operativas
 - **Fase 10:**
 - **Fase 11:**
 - **Fase 12:**
