@@ -38,7 +38,7 @@ Demostrar el uso de la gestion de vulnerabilidades, monitoreo SIEM, proteccion d
 - **Fase 07:** Certificados SSL TLS 
 - **Fase 08:** IAM y Gestion de Accesos 
 - **Fase 09:** Bitacoras Operativas
-- **Fase 10:**
+- **Fase 10:** Continuidad
 - **Fase 11:**
 - **Fase 12:**
 - **Fase 13:**
